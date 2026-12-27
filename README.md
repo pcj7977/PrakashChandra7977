@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Replace PrakashChandra7977 in the image URLs below after creating your account. -->
-<img src="assets/profile-banner.png" alt="Prakash Chandra Joshi - Cybersecurity Portfolio" width="100%">
+<img src="assets/profile-banner.png" alt="Prakash Chandra - Cybersecurity Portfolio" width="100%">
 
 <a href="https://github.com/PrakashChandra7977">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=800&lines=IT+Security+Administrator;Cyber+Security+Specialist;SOC+%7C+Endpoint+Security+%7C+EDR%2FXDR;Incident+Response+%7C+Vulnerability+Management;Learning+%7C+Building+%7C+Sharing" alt="Typing SVG">
@@ -97,20 +97,6 @@ All testing should be performed on systems you own or are explicitly authorised 
 ISO/IEC 27001 concepts • NIST Cybersecurity Framework concepts • MITRE ATT&CK • GDPR • HIPAA • PCI DSS
 
 *Framework familiarity and audit support do not imply certification or independent auditor status.*
-
-## 📈 GitHub Activity
-
-<div align="center">
-
-<!-- These cards populate after the profile repository and account are public. Replace username. -->
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=PrakashChandra7977&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PrakashChandra7977&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
-
-<img src="https://streak-stats.demolab.com?user=PrakashChandra7977&theme=tokyonight&hide_border=true" alt="GitHub streak">
-
-</div>
-
-*Statistics are provided by third-party services and may occasionally be unavailable or delayed.*
 
 ## 🎯 Current Learning & Development
 
